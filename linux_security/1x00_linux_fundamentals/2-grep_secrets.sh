@@ -1,2 +1,2 @@
 #!/bin/bash
-command grep -Rl "password =" "$1" 2>/dev/null
+grep -RIl -- "password =" "$1" 2>/dev/null
